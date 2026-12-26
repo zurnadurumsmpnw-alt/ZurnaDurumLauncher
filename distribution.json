@@ -1,0 +1,49 @@
+{
+  "version": "1.0.0",
+  "servers": [
+    {
+      "id": "zurnadurumnw",
+      "name": "ZurnaDurum NW",
+      "description": "ZurnaDurum SMP Resmi Sunucusu",
+      "icon": "https://githubusercontent.com",
+      "version": "1.21.11",
+      "address": "zurnadurumnw.aternos.me",
+      "minecraftVersion": "1.21.11",
+      "mainServer": true,
+      "autoconnect": true,
+      "modules": [
+        {
+          "id": "net.fabricmc:fabric-loader:0.16.10",
+          "name": "Fabric Loader",
+          "type": "Fabric",
+          "artifact": {
+            "size": 100000,
+            "url": "https://fabricmc.net"
+          }
+        },
+        {
+          "id": "net.fabricmc.fabric-api:fabric-api:0.141.6+1.21.11",
+          "name": "Fabric API",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "url": "https://githubusercontent.com"
+          }
+        },
+        {
+          "id": "de.maxhenkel.voicechat:voicechat:1.21.11-2.6.22",
+          "name": "Simple Voice Chat",
+          "type": "FabricMod",
+          "required": {
+            "value": true
+          },
+          "artifact": {
+            "url": "https://githubusercontent.com"
+          }
+        }
+      ]
+    }
+  ]
+}
